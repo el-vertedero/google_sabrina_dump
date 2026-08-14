@@ -1,0 +1,24 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.system_ext.brand=google
+ro.product.system_ext.device=sabrina
+ro.product.system_ext.manufacturer=Google
+ro.product.system_ext.model=Chromecast
+ro.product.system_ext.name=sabrina_prod_stable
+ro.system_ext.build.date=Wed Oct  1 02:49:53 UTC 2025
+ro.system_ext.build.date.utc=1759286993
+ro.system_ext.build.fingerprint=google/sabrina_prod_stable/sabrina:14/UTTC.250917.004/14193937:user/release-keys
+ro.system_ext.build.id=UTTC.250917.004
+ro.system_ext.build.tags=release-keys
+ro.system_ext.build.type=user
+ro.system_ext.build.version.incremental=14193937
+ro.system_ext.build.version.release=14
+ro.system_ext.build.version.release_or_codename=14
+ro.system_ext.build.version.sdk=34
+####################################
+# from variable PRODUCT_SYSTEM_EXT_PROPERTIES
+####################################
+# end of file
+

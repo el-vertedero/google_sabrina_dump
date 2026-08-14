@@ -1,0 +1,5 @@
+<config>
+    <!-- Feature flag required for availability of BBC app -->
+    <feature name="com.google.android.feature.tv.BBC" />
+</config>
+
