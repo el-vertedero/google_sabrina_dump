@@ -1,0 +1,1 @@
+androidboot.dynamic_partitions=true loop.max_part=4 androidboot.dtbo_idx=0 androidboot.boot_devices=ffe07000.emmc otg_device=1 loglevel=3

@@ -1,0 +1,14 @@
+# sabrina_prod_stable-user 14 UTTC.250917.004 14193937 release-keys
+- manufacturer: google
+- platform: sabrina
+- codename: sabrina
+- flavor: sabrina_prod_stable-user
+- release: 14
+- id: UTTC.250917.004
+- incremental: 14193937
+- tags: release-keys
+- fingerprint: google/sabrina_prod_stable/sabrina:14/UTTC.250917.004/14193937:user/release-keys
+- is_ab: false
+- brand: google
+- branch: sabrina_prod_stable-user-14-UTTC.250917.004-14193937-release-keys
+- repo: google_sabrina_dump
