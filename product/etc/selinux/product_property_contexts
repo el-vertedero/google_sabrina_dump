@@ -1,0 +1,13 @@
+#line 1 "device/google/sabrina/sepolicy/product_private/property_contexts"
+bluetooth.core.hogp.wait_us_after_uhid_open            u:object_r:bluetooth_config_prop:s0 exact int
+bluetooth.hid.wait_ms_after_uhid_open         u:object_r:bluetooth_config_prop:s0 exact int
+bluetooth.core.le.privacy.apply_identity_addr_after_paired.enabled u:object_r:bluetooth_config_prop:s0 exact bool
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/product_property_contexts/android_common/gen/newline"
+
+#line 1 "vendor/google/gms/src/sepolicy/tv/property_contexts"
+# used by mediashell
+ro.odm.cast.ssid_suffix u:object_r:odm_cast_prop:s0
+# TODO(359400735): Remove after root cause the av sync problem.
+odm.cast.audio_latency_adjust_ms u:object_r:odm_cast_prop:s0
+#line 1 "out/soong/.intermediates/system/sepolicy/contexts/product_property_contexts/android_common/gen/newline"
+

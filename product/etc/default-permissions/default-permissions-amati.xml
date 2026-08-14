@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<exceptions>
+    <exception package="com.google.android.apps.tv.dreamx">
+        <permission name="android.permission.ACCESS_FINE_LOCATION" fixed="false" />
+    </exception>
+
+    <exception package="com.google.android.apps.tv.launcherx">
+        <permission name="android.permission.RECORD_AUDIO" fixed="false" />
+    </exception>
+</exceptions>
