@@ -1,0 +1,12 @@
+parallel_restorecon_dir /sys
+parallel_restorecon_dir /sys/devices
+parallel_restorecon_dir /sys/devices/platform
+parallel_restorecon_dir /sys/devices/platform/ffe07000.emmc
+parallel_restorecon_dir /sys/devices/platform/ffe07000.emmc/mmc_host
+parallel_restorecon_dir /sys/devices/platform/ffe07000.emmc/mmc_host/mmc0
+parallel_restorecon_dir /sys/devices/platform/ffe07000.emmc/mmc_host/mmc0/mmc0:0001
+parallel_restorecon_dir /sys/devices/platform/ffe07000.emmc/mmc_host/mmc0/mmc0:0001/block
+parallel_restorecon_dir /sys/devices/platform/ffe07000.emmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0
+parallel_restorecon_dir /sys/devices/platform/soc
+parallel_restorecon_dir /sys/devices/virtual
+parallel_restorecon_dir /sys/devices/virtual/net

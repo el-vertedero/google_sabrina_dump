@@ -1,0 +1,8 @@
+on init
+  setprop vendor.sys.led_control disabled
+  start led_control_service
+
+service led_control_service /vendor/bin/led_control_service
+  user root
+  group system
+  seclabel u:r:led_control_service:s0
